@@ -1,0 +1,14 @@
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  /* Quitamos text-align center global para que cada componente decida su alineación */
+  text-align: left; 
+}
+
+/* Clase auxiliar para el contenido principal debajo del navbar */
+.main-content {
+  width: 100%;
+  min-height: calc(100vh - 80px); /* Resta altura aprox del navbar */
+  box-sizing: border-box;
+}

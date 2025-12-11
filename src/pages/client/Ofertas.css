@@ -1,0 +1,480 @@
+/* VARIABLES DE DISEÑO (Black & Gold Theme) */
+:root {
+  --gold-primary: #D4AF37;      /* Dorado Clásico */
+  --gold-hover: #AA8C2C;        /* Dorado oscuro */
+  --black-bg: #f9f9f9;          /* Fondo muy claro, casi blanco */
+  --black-card: #ffffff;
+  --black-rich: #1a1a1a;        /* Negro para textos principales y botones */
+  --text-gray: #555;            /* Gris para textos secundarios */
+  --border-gold: #E5C55A;       /* Borde dorado suave */
+  
+  --success-color: #10b981;
+  --warning-color: #f59e0b;
+  --danger-color: #ef4444;
+  
+  --radius: 4px; /* Bordes menos redondeados para mayor elegancia */
+  --shadow-luxury: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Contenedor General */
+.ofertas-container {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background-color: var(--black-bg);
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: var(--black-rich);
+}
+
+.ofertas-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.ofertas-header h1 {
+  color: var(--black-rich);
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.gold-divider-small {
+  width: 60px;
+  height: 3px;
+  background-color: var(--gold-primary);
+  margin: 0 auto 15px;
+}
+
+.ofertas-header p {
+  color: var(--text-gray);
+  font-size: 1.1rem;
+}
+
+/* === FORMULARIO DE RESERVA (Diseño Luxury) === */
+.reserva-wrapper {
+  margin-bottom: 60px;
+  display: flex;
+  justify-content: center;
+}
+
+.reserva-card-luxury {
+  background: var(--black-card);
+  padding: 40px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-luxury);
+  width: 100%;
+  max-width: 600px;
+  border: 1px solid var(--border-gold);
+  position: relative;
+  z-index: 10;
+}
+
+.reserva-header-luxury {
+  text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 20px;
+}
+
+.reserva-header-luxury h3 {
+  margin: 0;
+  color: var(--text-gray);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.reserva-servicio-gold {
+  display: block;
+  color: var(--black-rich);
+  font-weight: 700;
+  font-size: 1.6rem;
+  margin-top: 10px;
+}
+
+.reserva-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--black-rich);
+}
+
+.input-luxury {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: all 0.3s;
+  box-sizing: border-box;
+  color: var(--black-rich);
+  background-color: #fff;
+}
+
+.input-luxury:focus {
+  border-color: var(--gold-primary);
+  outline: none;
+  box-shadow: 0 0 0 1px var(--gold-primary);
+}
+
+.botones-reserva {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+.btn-confirmar-luxury {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 2px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 0.95rem;
+  background-color: var(--black-rich);
+  color: var(--gold-primary); /* Texto dorado sobre negro */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn-confirmar-luxury:hover {
+  background-color: var(--gold-primary);
+  color: var(--black-rich);
+}
+
+.btn-cancelar-luxury {
+  padding: 12px 25px;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 0.95rem;
+  background-color: transparent;
+  color: var(--text-gray);
+}
+
+.btn-cancelar-luxury:hover {
+  border-color: var(--black-rich);
+  color: var(--black-rich);
+}
+
+/* === GRID DE SERVICIOS (Luxury Style) === */
+.servicios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.card-servicio-luxury {
+  background: var(--black-card);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+  border: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.card-servicio-luxury:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-luxury);
+  border-color: var(--gold-primary);
+}
+
+.card-icon-luxury {
+  background: var(--black-rich); /* Fondo negro para el icono */
+  padding: 25px;
+  text-align: center;
+}
+
+.card-icon-gold {
+  font-size: 2.5rem;
+  /* Podrías usar un filtro para dorar el emoji si quisieras, pero el emoji normal está bien */
+}
+
+.card-content {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-servicio-luxury h3 {
+  color: var(--black-rich);
+  font-size: 1.3rem;
+  margin: 0 0 15px 0;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.card-details-luxury {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  background: #fdfdfd;
+  padding: 15px;
+  border: 1px solid #f0f0f0;
+  border-radius: 4px;
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.detail-item .label {
+  font-size: 0.75rem;
+  color: var(--text-gray);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.value-gold {
+  color: var(--gold-primary);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.value-text {
+  color: var(--black-rich);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.btn-agendar-luxury {
+  width: 100%;
+  padding: 14px;
+  background-color: var(--black-rich);
+  color: var(--gold-primary);
+  border: 1px solid var(--black-rich);
+  border-radius: 2px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: auto;
+  transition: all 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn-agendar-luxury:hover {
+  background-color: var(--gold-primary);
+  color: var(--black-rich);
+  border-color: var(--gold-primary);
+}
+
+/* === SECCIÓN MIS CITAS === */
+.mis-citas-section {
+  margin-top: 80px;
+}
+
+.section-header-luxury {
+  margin-bottom: 30px;
+  border-left: 4px solid var(--gold-primary);
+  padding-left: 15px;
+}
+
+.section-header-luxury h2 {
+  color: var(--black-rich);
+  font-size: 1.8rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+/* Grid de citas */
+.citas-user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.cita-user-card-luxury {
+  background: white;
+  border: 1px solid #eee;
+  padding: 25px;
+  border-radius: var(--radius);
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+}
+
+.cita-user-card-luxury:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+/* Bordes de estado */
+.status-pendiente { border-left: 4px solid var(--gold-primary); }
+.status-confirmada { border-left: 4px solid var(--black-rich); }
+.status-cancelada { border-left: 4px solid #ccc; opacity: 0.7; }
+
+.cita-header-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+}
+
+.cita-fecha {
+  color: var(--text-gray);
+  font-weight: 600;
+}
+
+.status-badge-luxury {
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  letter-spacing: 0.5px;
+}
+
+.badge-pendiente { background-color: #fff9db; color: #856404; border: 1px solid #ffeeba; }
+.badge-confirmada { background-color: #1a1a1a; color: #D4AF37; } /* Negro y dorado */
+.badge-cancelada { background-color: #f8f9fa; color: #6c757d; border: 1px solid #ddd; }
+
+.cita-servicio-name {
+  margin: 0 0 8px 0;
+  color: var(--black-rich);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.cita-hora {
+  margin: 0;
+  color: var(--text-gray);
+  font-size: 1rem;
+}
+
+/* Footer Pendiente */
+.cita-footer-pendiente-luxury {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px dashed #ddd;
+  color: #856404;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pulse-dot-gold {
+  width: 8px;
+  height: 8px;
+  background-color: var(--gold-primary);
+  border-radius: 50%;
+  animation: pulse-gold 2s infinite;
+}
+
+@keyframes pulse-gold {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(212, 175, 55, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+}
+
+/* Footer Confirmada */
+.cita-footer-confirmada-luxury {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+  color: var(--black-rich);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* Empty State */
+.no-citas-luxury {
+  text-align: center;
+  padding: 80px;
+  color: var(--text-gray);
+  background: white;
+  border: 1px dashed var(--gold-primary);
+  border-radius: var(--radius);
+}
+
+.icon-empty-gold {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  opacity: 0.6;
+}
+
+/* === LOADING & SPINNERS === */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  color: var(--black-rich);
+}
+
+.spinner-gold {
+  width: 45px;
+  height: 45px;
+  border: 3px solid rgba(0,0,0,0.1);
+  border-top: 3px solid var(--gold-primary);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+.spinner-mini {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(212, 175, 55, 0.3);
+  border-top: 2px solid var(--gold-primary);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* === ANIMACIONES === */
+.fade-in { animation: fadeIn 0.8s ease-out forwards; }
+.pop-in { animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards; }
+.slide-up { opacity: 0; animation: slideUp 0.6s ease-out forwards; }
+.delay-2 { animation-delay: 0.2s; }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes popIn { 
+  from { opacity: 0; transform: scale(0.95) translateY(15px); } 
+  to { opacity: 1; transform: scale(1) translateY(0); } 
+}
+@keyframes slideUp { 
+  from { opacity: 0; transform: translateY(20px); } 
+  to { opacity: 1; transform: translateY(0); } 
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .reserva-form .form-row { grid-template-columns: 1fr; gap: 15px; }
+  .ofertas-header h1 { font-size: 2rem; }
+  .mis-citas-section { margin-top: 50px; }
+}
